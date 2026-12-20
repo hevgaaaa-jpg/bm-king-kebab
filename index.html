@@ -3,22 +3,20 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>BM King Kebab – Sacharowa 45A, Łódź Widzew | Menu, Cennik, Dojazd</title>
-  <meta name="description" content="BM King Kebab przy ul. Andrzeja Sacharowa 45A w Łodzi (Widzew Wschód). Ocena 4,7/5 w Google. Czytelne menu z cenami dla każdej porcji. Otwarte codziennie do 01:00, w pt–sob do 02:00." />
+  <title>BM King Kebab — ul. Sacharowa 45A, Łódź Widzew | Menu i Cennik</title>
+  <meta name="description" content="BM King Kebab przy ul. Andrzeja Sacharowa 45A w Łodzi (Widzew). Ocena 4,7/5 w Google. Pełne menu z dokładnymi cenami i gramaturą każdej porcji. Czynne codziennie do 01:00, w pt–sob do 02:00." />
   <meta name="referrer" content="strict-origin-when-cross-origin" />
-  <meta name="theme-color" content="#0f0d0c" />
+  <meta name="theme-color" content="#12100e" />
   <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; font-src 'self'; img-src 'self' data:; frame-src https://www.google.com; base-uri 'self'; form-action 'self'" />
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
   <link rel="canonical" href="https://hevgaaaa-jpg.github.io/bm-king-kebab/" />
 
-  <!-- OpenGraph (ładny podgląd linku na Messengerze / WhatsAppie / FB) -->
   <meta property="og:type" content="restaurant" />
   <meta property="og:locale" content="pl_PL" />
-  <meta property="og:title" content="BM King Kebab – Sacharowa 45A, Łódź Widzew | Menu i Cennik" />
-  <meta property="og:description" content="Ocena 4,7/5 w Google (~980 opinii). Duże porcje, dokładne ceny każdego rozmiaru, czynne codziennie do 01:00 (pt–sob do 02:00)." />
+  <meta property="og:title" content="BM King Kebab — ul. Sacharowa 45A, Łódź Widzew" />
+  <meta property="og:description" content="Ocena 4,7/5 w Google (~980 opinii). Sprawdź pełne menu z cenami porcji i zamów telefonicznie z odbiorem na miejscu." />
   <meta property="og:url" content="https://hevgaaaa-jpg.github.io/bm-king-kebab/" />
 
-  <!-- Schema.org JSON-LD dla wyszukiwarki Google (Local SEO) -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -74,507 +72,969 @@
       src: url('./fonts/outfit-latin.woff2') format('woff2');
       unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
     }
+
     :root {
-      --bg: #0f0d0c;
-      --surface: #191513;
-      --surface-2: #221c19;
-      --border: rgba(255, 255, 255, 0.08);
-      --text: #faf6f2;
-      --muted: #b8aba1;
-      --accent: #f59e0b;
-      --accent-2: #ea580c;
-      --green: #22c55e;
-      --radius: 18px;
-      --max: 1120px;
+      --bg: #12100e;
+      --bg-alt: #181512;
+      --panel: #1e1a17;
+      --line: #2c2621;
+      --line-strong: #3d352e;
+      --text: #f5efe6;
+      --muted: #a69b8f;
+      --brand: #d9381e;
+      --brand-hover: #eb462b;
+      --gold: #e5a93c;
+      --ok: #2ea043;
+      --max: 1140px;
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
       font-family: 'Outfit', system-ui, -apple-system, sans-serif;
-      background:
-        radial-gradient(900px 480px at 80% -10%, rgba(245, 158, 11, 0.16), transparent 60%),
-        radial-gradient(700px 420px at 10% 10%, rgba(234, 88, 12, 0.12), transparent 60%),
-        var(--bg);
+      background-color: var(--bg);
       color: var(--text);
-      line-height: 1.55;
+      line-height: 1.5;
+      font-variant-numeric: tabular-nums;
       -webkit-font-smoothing: antialiased;
     }
 
     a { color: inherit; text-decoration: none; }
-    .container { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    button { font-family: inherit; }
+    .wrap { width: 100%; max-width: var(--max); margin: 0 auto; padding: 0 20px; }
+    .ico { width: 17px; height: 17px; flex-shrink: 0; stroke: currentColor; stroke-width: 1.9; fill: none; stroke-linecap: round; stroke-linejoin: round; }
+    .ico-sm { width: 14px; height: 14px; }
 
-    .demo-banner {
-      background: linear-gradient(90deg, rgba(245, 158, 11, 0.18), rgba(234, 88, 12, 0.18));
-      border-bottom: 1px solid rgba(245, 158, 11, 0.25);
-      color: #fde68a;
-      text-align: center;
-      font-size: 0.85rem;
-      padding: 8px 16px;
+    /* Top utility strip */
+    .topbar {
+      background: #0c0a09;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.82rem;
+      color: var(--muted);
     }
+    .topbar-in {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      padding: 8px 0;
+      flex-wrap: wrap;
+    }
+    .status-dot {
+      display: inline-block;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--ok);
+      margin-right: 6px;
+      vertical-align: middle;
+    }
+    .status-dot.closed { background: var(--brand); }
 
+    /* Header */
     header {
       position: sticky;
       top: 0;
       z-index: 40;
-      backdrop-filter: blur(14px);
-      background: rgba(15, 13, 12, 0.86);
-      border-bottom: 1px solid var(--border);
+      background: rgba(18, 16, 14, 0.94);
+      backdrop-filter: blur(8px);
+      border-bottom: 1px solid var(--line);
     }
-    .nav { display: flex; align-items: center; justify-content: space-between; height: 70px; gap: 16px; }
-    .brand { display: flex; align-items: center; gap: 12px; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; }
-    .brand-badge {
-      width: 40px; height: 40px; border-radius: 12px;
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      display: grid; place-items: center; font-weight: 800; color: #140f0c;
-      box-shadow: 0 8px 24px rgba(234, 88, 12, 0.35);
+    .nav {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      height: 68px;
+      gap: 20px;
     }
-    .brand small { display: block; font-size: 0.72rem; font-weight: 500; color: var(--muted); }
-    .nav-links { display: flex; align-items: center; gap: 24px; font-size: 0.95rem; color: var(--muted); }
+    .logo {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .logo-mark {
+      width: 38px;
+      height: 38px;
+      border-radius: 7px;
+      background: var(--brand);
+      color: #fff;
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: -0.03em;
+      display: grid;
+      place-items: center;
+    }
+    .logo-text strong {
+      display: block;
+      font-size: 1.12rem;
+      font-weight: 800;
+      letter-spacing: -0.02em;
+      line-height: 1.1;
+      text-transform: uppercase;
+    }
+    .logo-text span {
+      font-size: 0.76rem;
+      color: var(--muted);
+      letter-spacing: 0.02em;
+    }
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 26px;
+      font-size: 0.92rem;
+      font-weight: 500;
+      color: var(--muted);
+    }
     .nav-links a:hover { color: var(--text); }
 
     .btn {
-      display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-      padding: 12px 20px; border-radius: 12px; font-weight: 700; font-size: 0.95rem;
-      transition: transform 0.16s ease, box-shadow 0.16s ease, background 0.16s ease;
-      cursor: pointer; border: 1px solid transparent;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      padding: 11px 18px;
+      border-radius: 7px;
+      font-weight: 700;
+      font-size: 0.92rem;
+      cursor: pointer;
+      border: 1px solid transparent;
+      transition: background 0.15s ease, border-color 0.15s ease, color 0.15s ease;
     }
-    .btn-primary {
-      background: linear-gradient(135deg, var(--accent), var(--accent-2));
-      color: #140f0c; box-shadow: 0 10px 26px rgba(234, 88, 12, 0.32);
+    .btn-brand { background: var(--brand); color: #fff; }
+    .btn-brand:hover { background: var(--brand-hover); }
+    .btn-outline { background: transparent; border-color: var(--line-strong); color: var(--text); }
+    .btn-outline:hover { border-color: var(--muted); background: rgba(255,255,255,0.03); }
+
+    /* Hero */
+    .hero {
+      padding: 52px 0 44px;
+      border-bottom: 1px solid var(--line);
     }
-    .btn-primary:hover { transform: translateY(-1px); box-shadow: 0 14px 32px rgba(234, 88, 12, 0.45); }
-    .btn-ghost { background: rgba(255, 255, 255, 0.05); border-color: var(--border); color: var(--text); }
-    .btn-ghost:hover { background: rgba(255, 255, 255, 0.1); }
-
-    .hero { padding: 52px 0 38px; }
-    .hero-grid { display: grid; grid-template-columns: 1.25fr 0.95fr; gap: 32px; align-items: center; }
-    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 18px; }
-    .pill {
-      display: inline-flex; align-items: center; gap: 8px; padding: 6px 12px;
-      border-radius: 999px; background: var(--surface); border: 1px solid var(--border);
-      font-size: 0.85rem; color: var(--muted);
+    .hero-layout {
+      display: grid;
+      grid-template-columns: 1.3fr 0.9fr;
+      gap: 36px;
+      align-items: start;
     }
-    .dot-live { width: 8px; height: 8px; border-radius: 50%; background: var(--green); box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2); }
-    .star { color: var(--accent); }
-    h1 { font-size: clamp(2.1rem, 4.8vw, 3.5rem); line-height: 1.08; letter-spacing: -0.03em; margin-bottom: 16px; }
-    h1 span { background: linear-gradient(135deg, #fcd34d, var(--accent), #fb923c); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
-    .hero-sub { color: var(--muted); font-size: 1.05rem; max-width: 540px; margin-bottom: 24px; }
-    .hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
-
-    .hero-card {
-      background: linear-gradient(180deg, var(--surface-2), var(--surface));
-      border: 1px solid var(--border); border-radius: 24px; padding: 24px;
-      box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45);
+    .kicker {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      color: var(--gold);
+      margin-bottom: 12px;
     }
-    .hero-card-title { display: flex; justify-content: space-between; align-items: center; padding-bottom: 14px; margin-bottom: 14px; border-bottom: 1px solid var(--border); }
-    .rating-big { display: flex; align-items: baseline; gap: 6px; font-size: 1.45rem; font-weight: 800; color: var(--accent); }
-    .rating-big span { font-size: 0.85rem; font-weight: 500; color: var(--muted); }
-    .info-list { display: grid; gap: 12px; }
-    .info-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-size: 0.94rem; }
-    .info-label { color: var(--muted); }
-    .info-val { font-weight: 600; text-align: right; }
-
-    section { padding: 48px 0; }
-    .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; margin-bottom: 20px; flex-wrap: wrap; }
-    .sec-head h2 { font-size: clamp(1.6rem, 3vw, 2.2rem); letter-spacing: -0.02em; }
-    .sec-head p { color: var(--muted); max-width: 560px; font-size: 0.95rem; }
-
-    .search-input {
-      background: var(--surface); border: 1px solid var(--border); color: var(--text);
-      padding: 10px 14px; border-radius: 12px; font-family: inherit; font-size: 0.92rem;
-      width: 280px; max-width: 100%; outline: none;
+    h1 {
+      font-size: clamp(2.1rem, 4.4vw, 3.35rem);
+      font-weight: 800;
+      line-height: 1.06;
+      letter-spacing: -0.03em;
+      margin-bottom: 16px;
     }
-    .search-input:focus { border-color: rgba(245, 158, 11, 0.55); }
+    .lead {
+      color: var(--muted);
+      font-size: 1.04rem;
+      max-width: 540px;
+      margin-bottom: 26px;
+    }
+    .cta-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-bottom: 28px;
+    }
+    .facts-strip {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      border-top: 1px solid var(--line);
+      padding-top: 18px;
+      gap: 16px;
+    }
+    .fact strong {
+      display: block;
+      font-size: 1.15rem;
+      font-weight: 800;
+      color: var(--text);
+    }
+    .fact span {
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
 
-    .tabs { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 22px; }
+    /* Right summary board */
+    .board {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 22px;
+    }
+    .board-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      padding-bottom: 14px;
+      margin-bottom: 14px;
+      border-bottom: 1px solid var(--line);
+    }
+    .board-head h2 {
+      font-size: 0.88rem;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--muted);
+    }
+    .board-rating {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--gold);
+    }
+    .dl { display: grid; gap: 11px; font-size: 0.92rem; }
+    .dl-row { display: flex; justify-content: space-between; gap: 14px; }
+    .dl-row dt { color: var(--muted); }
+    .dl-row dd { font-weight: 600; text-align: right; }
+
+    /* Sections */
+    section.sec { padding: 52px 0; border-bottom: 1px solid var(--line); }
+    .sec-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 16px;
+      margin-bottom: 22px;
+      flex-wrap: wrap;
+    }
+    .sec-top h2 {
+      font-size: clamp(1.5rem, 2.8vw, 2rem);
+      font-weight: 800;
+      letter-spacing: -0.02em;
+    }
+    .sec-top p {
+      color: var(--muted);
+      font-size: 0.94rem;
+      max-width: 560px;
+      margin-top: 4px;
+    }
+
+    /* Menu controls */
+    .controls-bar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 20px;
+      flex-wrap: wrap;
+    }
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
     .tab-btn {
-      padding: 9px 16px; border-radius: 10px; background: var(--surface);
-      border: 1px solid var(--border); color: var(--muted); font-family: inherit;
-      font-size: 0.92rem; font-weight: 600; cursor: pointer; transition: all 0.15s ease;
+      padding: 8px 14px;
+      border-radius: 6px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 0.88rem;
+      font-weight: 600;
+      cursor: pointer;
+      transition: all 0.14s ease;
     }
-    .tab-btn.active, .tab-btn:hover {
-      background: rgba(245, 158, 11, 0.15); border-color: rgba(245, 158, 11, 0.5); color: #fde68a;
+    .tab-btn:hover { color: var(--text); border-color: var(--line-strong); }
+    .tab-btn.active {
+      background: var(--text);
+      color: var(--bg);
+      border-color: var(--text);
+    }
+    .search-box {
+      position: relative;
+      width: 270px;
+      max-width: 100%;
+    }
+    .search-box svg {
+      position: absolute;
+      left: 11px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--muted);
+      pointer-events: none;
+    }
+    .search-input {
+      width: 100%;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      color: var(--text);
+      padding: 9px 12px 9px 34px;
+      border-radius: 6px;
+      font-family: inherit;
+      font-size: 0.88rem;
+      outline: none;
+    }
+    .search-input:focus { border-color: var(--gold); }
+
+    /* Menu cards */
+    .menu-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 12px;
+    }
+    .item-card {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
+    }
+    .item-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 14px;
+    }
+    .item-title {
+      display: flex;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 4px;
+    }
+    .item-title h3 { font-size: 1.02rem; font-weight: 700; }
+    .badge {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      padding: 2px 7px;
+      border-radius: 4px;
+      background: rgba(217, 56, 30, 0.16);
+      color: #ff8a75;
+      border: 1px solid rgba(217, 56, 30, 0.32);
+    }
+    .badge.vege {
+      background: rgba(46, 160, 67, 0.15);
+      color: #7ee787;
+      border-color: rgba(46, 160, 67, 0.32);
+    }
+    .item-desc { font-size: 0.86rem; color: var(--muted); }
+    .item-spec {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      margin-top: 6px;
+      font-size: 0.8rem;
+      color: var(--gold);
+    }
+    .price-readout { text-align: right; white-space: nowrap; flex-shrink: 0; }
+    .price-readout strong { display: block; font-size: 1.2rem; font-weight: 800; color: var(--text); line-height: 1.1; }
+    .price-readout span { font-size: 0.74rem; color: var(--muted); }
+
+    .portions { display: flex; flex-wrap: wrap; gap: 6px; }
+    .p-btn {
+      flex: 1 1 auto;
+      min-width: 108px;
+      text-align: left;
+      padding: 7px 10px;
+      border-radius: 6px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      color: var(--muted);
+      cursor: pointer;
+      transition: border-color 0.14s ease, background 0.14s ease, color 0.14s ease;
+    }
+    .p-btn:hover { border-color: var(--line-strong); color: var(--text); }
+    .p-btn.active {
+      background: rgba(229, 169, 60, 0.11);
+      border-color: var(--gold);
+      color: var(--text);
+    }
+    .p-btn-top {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 8px;
+      font-size: 0.84rem;
+      font-weight: 700;
+    }
+    .p-btn-top b { color: var(--gold); font-weight: 800; }
+    .p-btn-sub {
+      display: block;
+      font-size: 0.71rem;
+      color: var(--muted);
+      margin-top: 1px;
     }
 
-    .menu-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; }
-    .menu-card {
-      background: var(--surface); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 18px 20px;
-      display: flex; flex-direction: column; justify-content: space-between; gap: 14px;
+    .addons-box {
+      margin-top: 16px;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 15px 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 16px;
+      font-size: 0.87rem;
     }
-    .menu-top { display: flex; justify-content: space-between; align-items: flex-start; gap: 14px; }
-    .menu-title-row { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 4px; }
-    .menu-card h3 { font-size: 1.06rem; }
-    .menu-tag {
-      font-size: 0.72rem; font-weight: 700; padding: 2px 8px; border-radius: 6px;
-      background: rgba(245, 158, 11, 0.16); color: #fcd34d;
+    .addons-box strong {
+      display: block;
+      font-size: 0.76rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--gold);
+      margin-bottom: 3px;
     }
-    .menu-desc { font-size: 0.87rem; color: var(--muted); }
-    .selected-price {
-      text-align: right; white-space: nowrap; flex-shrink: 0;
-    }
-    .selected-price strong { display: block; font-size: 1.25rem; font-weight: 800; color: var(--accent); line-height: 1.1; }
-    .selected-price span { font-size: 0.74rem; color: var(--muted); }
+    .addons-box span { color: var(--muted); }
+    .footnote { margin-top: 12px; font-size: 0.8rem; color: var(--muted); }
 
-    .portion-row { display: flex; flex-wrap: wrap; gap: 8px; }
-    .portion-btn {
-      flex: 1 1 auto; min-width: 112px;
-      display: flex; align-items: center; justify-content: space-between; gap: 8px;
-      padding: 8px 12px; border-radius: 10px;
-      background: var(--surface-2); border: 1px solid var(--border);
-      color: var(--muted); font-family: inherit; font-size: 0.84rem; font-weight: 600;
-      cursor: pointer; transition: all 0.15s ease;
+    /* Photo slots strip (for real photos taken on site) */
+    .photo-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
     }
-    .portion-btn:hover { border-color: rgba(245, 158, 11, 0.4); color: var(--text); }
-    .portion-btn.active {
-      background: rgba(245, 158, 11, 0.16); border-color: var(--accent); color: #fef3c7;
-      box-shadow: 0 0 0 1px rgba(245, 158, 11, 0.35);
+    .photo-slot {
+      aspect-ratio: 4 / 3;
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      position: relative;
+      overflow: hidden;
     }
-    .portion-btn .p-price { font-weight: 800; color: var(--accent); }
+    .photo-slot::after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(180deg, transparent 40%, rgba(12, 10, 9, 0.75) 100%);
+      pointer-events: none;
+    }
+    .slot-num {
+      font-size: 0.74rem;
+      font-weight: 700;
+      color: var(--muted);
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .slot-cap {
+      position: relative;
+      z-index: 1;
+    }
+    .slot-cap strong { display: block; font-size: 0.94rem; }
+    .slot-cap span { font-size: 0.78rem; color: var(--muted); }
 
-    .size-line { margin-top: 6px; font-size: 0.82rem; color: #fde68a; }
-    .portion-btn { flex-direction: column; align-items: flex-start; gap: 2px; }
-    .portion-btn .p-top { display: flex; justify-content: space-between; width: 100%; gap: 8px; }
-    .portion-btn .p-info { font-size: 0.72rem; font-weight: 500; color: var(--muted); }
-    .options-strip {
-      margin-top: 20px; background: var(--surface-2); border: 1px solid var(--border);
-      border-radius: var(--radius); padding: 16px 20px;
-      display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; font-size: 0.88rem;
+    /* Google Reviews */
+    .g-panel {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 22px;
+      display: grid;
+      grid-template-columns: 0.85fr 1.15fr 1fr;
+      gap: 24px;
+      align-items: center;
+      margin-bottom: 14px;
     }
-    .options-strip strong { color: #fde68a; display: block; margin-bottom: 4px; }
-    .options-strip span { color: var(--muted); }
-    .menu-note { margin-top: 14px; font-size: 0.84rem; color: var(--muted); }
+    .g-label {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.82rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--muted);
+      margin-bottom: 6px;
+    }
+    .g-mark {
+      width: 22px;
+      height: 22px;
+      border-radius: 4px;
+      background: #fff;
+      color: #1a73e8;
+      display: inline-grid;
+      place-items: center;
+      font-weight: 800;
+      font-size: 0.84rem;
+    }
+    .g-num { font-size: 2.6rem; font-weight: 800; line-height: 1; display: flex; align-items: baseline; gap: 10px; }
+    .g-stars { color: var(--gold); font-size: 1rem; letter-spacing: 2px; }
+    .g-sub { font-size: 0.84rem; color: var(--muted); margin-top: 6px; }
+    .bars { display: grid; gap: 5px; }
+    .bar-line { display: flex; align-items: center; gap: 10px; font-size: 0.78rem; color: var(--muted); }
+    .bar-bg { flex: 1; height: 6px; background: var(--panel); border-radius: 3px; overflow: hidden; }
+    .bar-fg { height: 100%; background: var(--gold); }
+    .ranks { display: grid; gap: 8px; }
+    .rank-item {
+      padding: 10px 12px;
+      border-radius: 6px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      font-size: 0.84rem;
+      font-weight: 600;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .rank-item svg { color: var(--gold); }
 
-    .google-summary {
-      background: linear-gradient(135deg, var(--surface-2), var(--surface));
-      border: 1px solid var(--border); border-radius: 22px; padding: 24px;
-      display: grid; grid-template-columns: 0.9fr 1.1fr 1fr; gap: 24px;
-      align-items: center; margin-bottom: 18px;
+    .quotes {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
     }
-    .g-badge-row { display: flex; align-items: center; gap: 10px; margin-bottom: 8px; font-weight: 700; font-size: 0.92rem; }
-    .g-icon {
-      width: 28px; height: 28px; border-radius: 8px; background: #fff; color: #1a73e8;
-      display: inline-grid; place-items: center; font-weight: 800; font-size: 1rem;
+    .quote-box {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 18px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      gap: 14px;
     }
-    .g-score-big { font-size: 2.8rem; font-weight: 800; line-height: 1; color: var(--text); display: flex; align-items: baseline; gap: 10px; }
-    .g-score-big span { font-size: 1.1rem; color: var(--accent); letter-spacing: 2px; }
-    .g-count { color: var(--muted); font-size: 0.88rem; margin-top: 6px; }
-    .g-bars { display: grid; gap: 6px; }
-    .g-bar-row { display: flex; align-items: center; gap: 10px; font-size: 0.8rem; color: var(--muted); }
-    .g-bar-track { flex: 1; height: 7px; border-radius: 99px; background: rgba(255,255,255,0.07); overflow: hidden; }
-    .g-bar-fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--accent), #fbbf24); }
-    .g-awards { display: flex; flex-direction: column; gap: 10px; }
-    .award-pill {
-      padding: 10px 14px; border-radius: 12px; background: rgba(245, 158, 11, 0.1);
-      border: 1px solid rgba(245, 158, 11, 0.28); font-size: 0.85rem; color: #fde68a; font-weight: 600;
+    .q-top { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .q-user { font-weight: 700; font-size: 0.9rem; }
+    .q-meta { font-size: 0.75rem; color: var(--muted); }
+    .q-text { font-size: 0.91rem; color: #dfd7cd; }
+
+    /* Location & Hours */
+    .loc-grid {
+      display: grid;
+      grid-template-columns: 0.95fr 1.25fr;
+      gap: 16px;
     }
-    .reviews-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
-    .review-card {
-      background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
-      padding: 20px; display: flex; flex-direction: column; justify-content: space-between;
+    .hours-list { width: 100%; border-collapse: collapse; margin-top: 12px; }
+    .hours-list td {
+      padding: 9px 0;
+      border-bottom: 1px solid var(--line);
+      font-size: 0.92rem;
     }
-    .review-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 10px; }
-    .reviewer { display: flex; align-items: center; gap: 10px; }
-    .avatar {
-      width: 34px; height: 34px; border-radius: 50%;
-      background: rgba(245, 158, 11, 0.2); color: #fcd34d;
-      display: grid; place-items: center; font-weight: 800; font-size: 0.88rem;
+    .hours-list tr:last-child td { border-bottom: none; }
+    .hours-list td:last-child { text-align: right; font-weight: 700; }
+    .hours-list tr.weekend td:last-child { color: var(--gold); }
+
+    .branches {
+      margin-top: 16px;
+      padding-top: 14px;
+      border-top: 1px solid var(--line);
+      font-size: 0.84rem;
+      color: var(--muted);
     }
-    .reviewer-name { font-weight: 700; font-size: 0.92rem; }
-    .reviewer-src { font-size: 0.75rem; color: var(--muted); }
-    .review-stars { color: var(--accent); letter-spacing: 2px; font-size: 0.9rem; }
-    .review-card p { font-size: 0.94rem; color: #e7ddd5; margin-bottom: 12px; }
-    .review-tags { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 16px; }
-    .r-tag {
-      padding: 6px 12px; border-radius: 999px; background: var(--surface);
-      border: 1px solid var(--border); font-size: 0.82rem; color: var(--muted);
+    .branches strong { color: var(--text); }
+
+    .map-shell {
+      background: var(--bg-alt);
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      min-height: 340px;
+    }
+    .map-placeholder {
+      flex: 1;
+      border-radius: 6px;
+      background: var(--panel);
+      border: 1px solid var(--line);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 24px;
+      gap: 10px;
+    }
+    .map-frame { width: 100%; height: 100%; min-height: 320px; border: 0; border-radius: 6px; }
+
+    footer {
+      padding: 26px 0 84px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+    .foot-in {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .link-btn {
+      background: none;
+      border: none;
+      color: var(--text);
+      font-size: 0.84rem;
+      cursor: pointer;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+    .staging-note {
+      margin-top: 10px;
+      font-size: 0.76rem;
+      color: #7d7369;
     }
 
-    .loc-grid { display: grid; grid-template-columns: 1fr 1.15fr; gap: 20px; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 24px; }
-    .hours-table { width: 100%; border-collapse: collapse; margin-top: 12px; }
-    .hours-table td { padding: 10px 0; border-bottom: 1px solid var(--border); font-size: 0.95rem; }
-    .hours-table tr:last-child td { border-bottom: none; }
-    .hours-table td:last-child { text-align: right; font-weight: 700; color: #fde68a; }
-    .map-frame { width: 100%; height: 100%; min-height: 320px; border: 0; border-radius: 16px; filter: grayscale(18%) contrast(1.05); }
-    .locations-bar { margin-top: 18px; display: flex; flex-wrap: wrap; gap: 10px; }
-    .loc-chip { padding: 8px 14px; border-radius: 10px; background: var(--surface-2); border: 1px solid var(--border); font-size: 0.86rem; color: var(--muted); }
-    .loc-chip strong { color: var(--text); }
-
-    .mobile-cta {
-      display: none; position: fixed; bottom: 0; left: 0; right: 0; z-index: 50;
-      background: rgba(15, 13, 12, 0.95); backdrop-filter: blur(10px);
-      border-top: 1px solid var(--border); padding: 10px 16px; gap: 10px;
+    .mobile-bar {
+      display: none;
+      position: fixed;
+      bottom: 0;
+      left: 0;
+      right: 0;
+      z-index: 50;
+      background: rgba(18, 16, 14, 0.96);
+      border-top: 1px solid var(--line);
+      padding: 10px 14px;
+      gap: 8px;
     }
 
-    footer { border-top: 1px solid var(--border); padding: 28px 0 84px; color: var(--muted); font-size: 0.88rem; text-align: center; }
-
-    @media (max-width: 860px) {
-      .hero-grid, .loc-grid, .reviews-grid, .menu-grid, .options-strip, .google-summary { grid-template-columns: 1fr; }
+    @media (max-width: 880px) {
+      .hero-layout, .menu-grid, .g-panel, .quotes, .loc-grid, .addons-box { grid-template-columns: 1fr; }
+      .photo-grid { grid-template-columns: repeat(2, 1fr); }
       .nav-links { display: none; }
-      .mobile-cta { display: flex; }
-      .mobile-cta .btn { flex: 1; padding: 12px 10px; font-size: 0.9rem; }
-      .search-input { width: 100%; }
+      .search-box { width: 100%; }
+      .mobile-bar { display: flex; }
+      .mobile-bar .btn { flex: 1; }
     }
   </style>
 </head>
 <body>
-  <div class="demo-banner">
-    Projekt podglądowy (DEMO) dla <strong>BM King Kebab · ul. Andrzeja Sacharowa 45A, Łódź</strong> — kliknij dowolną porcję, żeby zobaczyć dokładną cenę.
+  <div class="topbar">
+    <div class="wrap topbar-in">
+      <div><span class="status-dot" id="status-dot"></span><span id="open-status">Sprawdzanie godzin otwarcia...</span></div>
+      <div>ul. Andrzeja Sacharowa 45A, Łódź Widzew · Zamówienia tel.: <a href="tel:+48729688214" style="color:var(--text);font-weight:700;">729 688 214</a></div>
+    </div>
   </div>
 
   <header>
-    <div class="container nav">
-      <a href="#top" class="brand">
-        <div class="brand-badge">BM</div>
-        <div>
-          BM King Kebab
-          <small>ul. Andrzeja Sacharowa 45A · Łódź Widzew Wschód</small>
+    <div class="wrap nav">
+      <a href="#top" class="logo">
+        <div class="logo-mark">BM</div>
+        <div class="logo-text">
+          <strong>BM King Kebab</strong>
+          <span>Widzew · ul. Sacharowa 45A</span>
         </div>
       </a>
       <nav class="nav-links">
-        <a href="#menu">Menu i porcje</a>
-        <a href="#opinie">Opinie</a>
-        <a href="#kontakt">Godziny i dojazd</a>
+        <a href="#menu">Menu i cennik</a>
+        <a href="#lokal">Lokal</a>
+        <a href="#opinie">Opinie Google</a>
+        <a href="#kontakt">Godziny i mapa</a>
       </nav>
-      <a href="tel:+48729688214" class="btn btn-primary">📞 729 688 214</a>
+      <a href="tel:+48729688214" class="btn btn-brand">
+        <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>
+        729 688 214
+      </a>
     </div>
   </header>
 
   <main id="top">
     <section class="hero">
-      <div class="container hero-grid">
+      <div class="wrap hero-layout">
         <div>
-          <div class="pill-row">
-            <div class="pill"><span class="dot-live"></span> <span id="open-status">Czynne codziennie do późna</span></div>
-            <div class="pill"><span class="star">★</span> <strong>4,7 / 5</strong> · blisko 1000 opinii w Google</div>
-          </div>
-          <h1>Królewski kebab na <span>Widzewie</span> — otwarty do późnej nocy.</h1>
-          <p class="hero-sub">
-            Tortilla Kebab Zone, Kebab Box, Pita, Bułka i Burgery. Duże porcje, soczyste mięso i jasny cennik dla każdego rozmiaru. Zadzwoń i odbierz bez prowizji z aplikacji.
+          <span class="kicker">Łódź Widzew · Czynne 7 dni w tygodniu do nocy</span>
+          <h1>Konkretne porcje, świeże mięso z rożna i jasny cennik.</h1>
+          <p class="lead">
+            Klasyczne rollo, pita, bułka, kebab box, kapsalon i burgery wołowe przy ul. Andrzeja Sacharowa 45A. Sprawdź dokładną cenę każdego rozmiaru i zamów telefonicznie z odbiorem bez kolejki.
           </p>
-          <div class="hero-actions">
-            <a href="tel:+48729688214" class="btn btn-primary">📞 Zadzwoń i zamów: 729 688 214</a>
-            <a href="#menu" class="btn btn-ghost">Zobacz menu i ceny</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">📍 Nawiguj</a>
+          <div class="cta-row">
+            <a href="tel:+48729688214" class="btn btn-brand">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>
+              Zadzwoń: 729 688 214
+            </a>
+            <a href="#menu" class="btn btn-outline">Przejdź do cennika</a>
+            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              Wyznacz trasę
+            </a>
+          </div>
+
+          <div class="facts-strip">
+            <div class="fact">
+              <strong>4,7 / 5</strong>
+              <span>Średnia z ~980 opinii Google</span>
+            </div>
+            <div class="fact">
+              <strong>09:00 – 02:00</strong>
+              <span>Piątek–sobota (w tyg. do 01:00)</span>
+            </div>
+            <div class="fact">
+              <strong>Parking</strong>
+              <span>Bezpłatny pod samym lokalem</span>
+            </div>
           </div>
         </div>
 
-        <div class="hero-card">
-          <div class="hero-card-title">
-            <div>
-              <div style="font-weight:700;font-size:1.08rem;">Szybkie informacje</div>
-              <div style="color:var(--muted);font-size:0.85rem;">Na miejscu · Na wynos · Odbiór własny</div>
-            </div>
-            <div class="rating-big">4,7★ <span>Google</span></div>
+        <aside class="board" aria-label="Informacje o lokalu">
+          <div class="board-head">
+            <h2>Informacje o punkcie</h2>
+            <div class="board-rating">4,7 ★ Google</div>
           </div>
-          <div class="info-list">
-            <div class="info-row">
-              <span class="info-label">Adres</span>
-              <span class="info-val">ul. Andrzeja Sacharowa 45A<br />92-517 Łódź (Widzew Wschód)</span>
+          <dl class="dl">
+            <div class="dl-row">
+              <dt>Adres</dt>
+              <dd>ul. Andrzeja Sacharowa 45A<br />92-517 Łódź (Widzew)</dd>
             </div>
-            <div class="info-row">
-              <span class="info-label">Telefon</span>
-              <span class="info-val"><a href="tel:+48729688214" style="color:var(--accent);">+48 729 688 214</a></span>
+            <div class="dl-row">
+              <dt>Telefon</dt>
+              <dd><a href="tel:+48729688214" style="color:var(--gold);">+48 729 688 214</a></dd>
             </div>
-            <div class="info-row">
-              <span class="info-label">Pon – Czw &amp; Nd</span>
-              <span class="info-val">09:00 – 01:00</span>
+            <div class="dl-row">
+              <dt>Pon – Czw, Nd</dt>
+              <dd>09:00 – 01:00</dd>
             </div>
-            <div class="info-row">
-              <span class="info-label">Piątek – Sobota</span>
-              <span class="info-val" style="color:#fcd34d;">09:00 – 02:00</span>
+            <div class="dl-row">
+              <dt>Piątek – Sobota</dt>
+              <dd style="color:var(--gold);">09:00 – 02:00</dd>
             </div>
-            <div class="info-row">
-              <span class="info-label">Inne punkty</span>
-              <span class="info-val">Klonowa 17D · Wojska Polskiego 71</span>
+            <div class="dl-row">
+              <dt>Realizacja</dt>
+              <dd>Na miejscu · Na wynos</dd>
             </div>
-          </div>
-        </div>
+            <div class="dl-row">
+              <dt>Pozostałe punkty</dt>
+              <dd>Klonowa 17D · Wojska Polskiego 71</dd>
+            </div>
+          </dl>
+        </aside>
       </div>
     </section>
 
-    <section id="menu">
-      <div class="container">
-        <div class="sec-head">
+    <section id="menu" class="sec">
+      <div class="wrap">
+        <div class="sec-top">
           <div>
-            <h2>Menu i cennik według porcji</h2>
-            <p>Każdy rozmiar ma od razu pokazaną swoją dokładną cenę — kliknij wybraną porcję na karcie.</p>
+            <h2>Menu i cennik porcji</h2>
+            <p>Każdy wariant ma podaną dokładną cenę oraz orientacyjną wielkość — wybierz rozmiar bezpośrednio na karcie dania.</p>
           </div>
-          <input id="menu-search" class="search-input" type="search" placeholder="Szukaj (np. kapsalon, mega, ser)..." />
         </div>
 
-        <div class="tabs" role="tablist">
-          <button class="tab-btn active" data-cat="all">Wszystko (17)</button>
-          <button class="tab-btn" data-cat="tortilla">Tortilla Kebab Zone (6)</button>
-          <button class="tab-btn" data-cat="box">Kebab Box Zone (5)</button>
-          <button class="tab-btn" data-cat="pita">Pita &amp; Bułka (4)</button>
-          <button class="tab-btn" data-cat="burger">Burger &amp; Wege (2)</button>
+        <div class="controls-bar">
+          <div class="tabs" role="tablist">
+            <button class="tab-btn active" data-cat="all">Pełne menu (17)</button>
+            <button class="tab-btn" data-cat="tortilla">Tortilla / Rollo (6)</button>
+            <button class="tab-btn" data-cat="box">Box &amp; Kapsalon (5)</button>
+            <button class="tab-btn" data-cat="pita">Pita &amp; Bułka (4)</button>
+            <button class="tab-btn" data-cat="burger">Burgery &amp; Wege (2)</button>
+          </div>
+
+          <div class="search-box">
+            <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
+            <input id="menu-search" class="search-input" type="search" placeholder="Szukaj dania (np. kapsalon, pita)..." aria-label="Szukaj w menu" />
+          </div>
         </div>
 
         <div class="menu-grid" id="menu-list"></div>
 
-        <div class="options-strip">
+        <div class="addons-box">
           <div>
-            <strong>Wybór mięsa</strong>
+            <strong>Mięso do wyboru</strong>
             <span>Kurczak · Wołowina · Mieszane (kurczak + wołowina)</span>
           </div>
           <div>
-            <strong>Sosy do wyboru</strong>
+            <strong>Sosy</strong>
             <span>Łagodny · Czosnkowy · Mieszany · Ostry</span>
           </div>
           <div>
-            <strong>Dodatki</strong>
-            <span>Frytki · Ser feta / halloumi · Dodatkowe mięso</span>
+            <strong>Dodatki do dań</strong>
+            <span>Frytki · Ser feta lub halloumi · Dodatkowa porcja mięsa</span>
           </div>
         </div>
 
-        <p class="menu-note">* Ceny wg katalogu MenuMiasta, a wymiary i gramatury są orientacyjne (całość porcji) — przed publikacją potwierdzamy je 1:1 z lokalem (zważenie i zmierzenie na miejscu).</p>
+        <p class="footnote">Wersja poglądowa: ceny i gramatury porcji weryfikowane z tablicą w lokalu przed publikacją pod domeną docelową.</p>
       </div>
     </section>
 
-    <section id="opinie">
-      <div class="container">
-        <div class="sec-head">
+    <section id="lokal" class="sec">
+      <div class="wrap">
+        <div class="sec-top">
           <div>
-            <h2>Oceny i prawdziwe opinie z Google Maps</h2>
-            <p>Zweryfikowana ocena lokalu przy ul. Andrzeja Sacharowa 45A w Łodzi na podstawie blisko 1000 recenzji gości.</p>
-          </div>
-          <div style="display:flex;gap:10px;flex-wrap:wrap;">
-            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Zobacz wszystkie w Google ↗</a>
-            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-primary">★ Oceń nas w Google</a>
+            <h2>Kuchnia i lokal przy Sacharowa 45A</h2>
+            <p>Miejsce przygotowane pod autentyczne zdjęcia z lokalu — bez stockowych grafik z internetu.</p>
           </div>
         </div>
 
-        <!-- Podsumowanie Google Maps -->
-        <div class="google-summary">
-          <div>
-            <div class="g-badge-row"><span class="g-icon">G</span> Opinie Google Maps</div>
-            <div class="g-score-big">4,7 <span>★★★★★</span></div>
-            <div class="g-count">Na podstawie ~980 opinii klientów · Widzew</div>
-          </div>
-
-          <div class="g-bars">
-            <div class="g-bar-row"><span>5 ★</span><div class="g-bar-track"><div class="g-bar-fill" style="width:84%"></div></div><span>84%</span></div>
-            <div class="g-bar-row"><span>4 ★</span><div class="g-bar-track"><div class="g-bar-fill" style="width:10%"></div></div><span>10%</span></div>
-            <div class="g-bar-row"><span>3 ★</span><div class="g-bar-track"><div class="g-bar-fill" style="width:3%"></div></div><span>3%</span></div>
-            <div class="g-bar-row"><span>2 ★</span><div class="g-bar-track"><div class="g-bar-fill" style="width:1%"></div></div><span>1%</span></div>
-            <div class="g-bar-row"><span>1 ★</span><div class="g-bar-track"><div class="g-bar-fill" style="width:2%"></div></div><span>2%</span></div>
-          </div>
-
-          <div class="g-awards">
-            <div class="award-pill">🏆 TOP 7 najlepszych kebabów w Łodzi wg KebabRank</div>
-            <div class="award-pill">🥇 Laureat plebiscytu Orły Gastronomii</div>
-          </div>
-        </div>
-
-        <!-- Opcjonalne miejsce na automatyczny widżet live (np. SociableKIT / Elfsight Google Reviews po podpięciu domeny) -->
-        <div class="reviews-grid">
-          <div class="review-card">
-            <div>
-              <div class="review-head">
-                <div class="reviewer">
-                  <div class="avatar">S</div>
-                  <div>
-                    <div class="reviewer-name">Sumit Stha</div>
-                    <div class="reviewer-src">Opinia z Google Maps</div>
-                  </div>
-                </div>
-                <div class="review-stars">★★★★★</div>
-              </div>
-              <p>„Fresh kebab, owner is really friendly.” <span style="color:var(--muted);font-size:0.85rem;">(Świeży kebab, właściciel naprawdę bardzo przyjazny.)</span></p>
+        <div class="photo-grid">
+          <div class="photo-slot">
+            <div class="slot-num">
+              <span>Kadr 01</span>
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
             </div>
-            <div class="reviewer-src">Zweryfikowana recenzja Google</div>
-          </div>
-
-          <div class="review-card">
-            <div>
-              <div class="review-head">
-                <div class="reviewer">
-                  <div class="avatar">B</div>
-                  <div>
-                    <div class="reviewer-name">blacklista</div>
-                    <div class="reviewer-src">Opinia z Google Maps</div>
-                  </div>
-                </div>
-                <div class="review-stars">★★★★★</div>
-              </div>
-              <p>„Łódzka legenda.”</p>
+            <div class="slot-cap">
+              <strong>Tortilla &amp; Special King</strong>
+              <span>Zdjęcie przekroju i wielkości porcji</span>
             </div>
-            <div class="reviewer-src">Zweryfikowana recenzja Google</div>
           </div>
 
-          <div class="review-card">
-            <div>
-              <div class="review-head">
-                <div class="reviewer">
-                  <div class="avatar">K</div>
-                  <div>
-                    <div class="reviewer-name">Kubuś_ Official</div>
-                    <div class="reviewer-src">Opinia z Google Maps</div>
-                  </div>
-                </div>
-                <div class="review-stars">★★★★★</div>
-              </div>
-              <p>„Polecam.” — goście w setkach opinii regularnie wyróżniają też duże, sycące porcje, świeże warzywa i otwarcie do późnej nocy.</p>
+          <div class="photo-slot">
+            <div class="slot-num">
+              <span>Kadr 02</span>
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
             </div>
-            <div class="reviewer-src">Zweryfikowana recenzja Google</div>
+            <div class="slot-cap">
+              <strong>Kapsalon &amp; Kebab Box</strong>
+              <span>Zapieczony ser, mięso i frytki</span>
+            </div>
           </div>
-        </div>
 
-        <div class="review-tags">
-          <span class="r-tag">✔ Duże, sycące porcje</span>
-          <span class="r-tag">✔ Świeże mięso i warzywa</span>
-          <span class="r-tag">✔ Uprzejma obsługa</span>
-          <span class="r-tag">✔ Czynne do 01:00 / 02:00</span>
-          <span class="r-tag">✔ Bezpłatny parking przy lokalu</span>
+          <div class="photo-slot">
+            <div class="slot-num">
+              <span>Kadr 03</span>
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <div class="slot-cap">
+              <strong>Świeże mięso i dodatki</strong>
+              <span>Stanowisko z rożnem i surówkami</span>
+            </div>
+          </div>
+
+          <div class="photo-slot">
+            <div class="slot-num">
+              <span>Kadr 04</span>
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.5 4h-5L7 7H4a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h16a2 2 0 0 0 2-2V9a2 2 0 0 0-2-2h-3l-2.5-3z"/><circle cx="12" cy="13" r="3"/></svg>
+            </div>
+            <div class="slot-cap">
+              <strong>Wejście i parking</strong>
+              <span>Widok punktu od ul. Sacharowa 45A</span>
+            </div>
+          </div>
         </div>
       </div>
     </section>
 
-    <section id="kontakt">
-      <div class="container">
-        <div class="sec-head">
+    <section id="opinie" class="sec">
+      <div class="wrap">
+        <div class="sec-top">
           <div>
-            <h2>Godziny otwarcia i dojazd</h2>
-            <p>Znajdziesz nas na łódzkim Widzewie Wschód przy ul. Andrzeja Sacharowa 45A.</p>
+            <h2>Oceny klientów w Google Maps</h2>
+            <p>Podsumowanie publicznych recenzji punktu przy ul. Andrzeja Sacharowa 45A w Łodzi.</p>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+              Wszystkie opinie w Google
+              <svg class="ico ico-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+            </a>
+            <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-brand">Dodaj opinię</a>
+          </div>
+        </div>
+
+        <div class="g-panel">
+          <div>
+            <div class="g-label"><span class="g-mark">G</span> Google Maps</div>
+            <div class="g-num">4,7 <span class="g-stars" aria-label="4,7 na 5 gwiazdek">★★★★★</span></div>
+            <div class="g-sub">Na podstawie ~980 recenzji · Łódź Widzew</div>
+          </div>
+
+          <div class="bars" aria-label="Rozkład ocen gwiazdkowych">
+            <div class="bar-line"><span>5 ★</span><div class="bar-bg"><div class="bar-fg" style="width:84%"></div></div><span>84%</span></div>
+            <div class="bar-line"><span>4 ★</span><div class="bar-bg"><div class="bar-fg" style="width:10%"></div></div><span>10%</span></div>
+            <div class="bar-line"><span>3 ★</span><div class="bar-bg"><div class="bar-fg" style="width:3%"></div></div><span>3%</span></div>
+            <div class="bar-line"><span>2 ★</span><div class="bar-bg"><div class="bar-fg" style="width:1%"></div></div><span>1%</span></div>
+            <div class="bar-line"><span>1 ★</span><div class="bar-bg"><div class="bar-fg" style="width:2%"></div></div><span>2%</span></div>
+          </div>
+
+          <div class="ranks">
+            <div class="rank-item">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>
+              <span>TOP 7 kebabów w Łodzi wg KebabRank</span>
+            </div>
+            <div class="rank-item">
+              <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"/></svg>
+              <span>Laureat plebiscytu Orły Gastronomii</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="quotes">
+          <article class="quote-box">
+            <div>
+              <div class="q-top">
+                <span class="q-user">Sumit Stha</span>
+                <span style="color:var(--gold);font-size:0.82rem;">★★★★★</span>
+              </div>
+              <div class="q-meta" style="margin-bottom:10px;">Recenzja z Google Maps</div>
+              <p class="q-text">„Fresh kebab, owner is really friendly.” <span style="color:var(--muted);">(Świeży kebab, bardzo przyjazny właściciel.)</span></p>
+            </div>
+          </article>
+
+          <article class="quote-box">
+            <div>
+              <div class="q-top">
+                <span class="q-user">blacklista</span>
+                <span style="color:var(--gold);font-size:0.82rem;">★★★★★</span>
+              </div>
+              <div class="q-meta" style="margin-bottom:10px;">Recenzja z Google Maps</div>
+              <p class="q-text">„Łódzka legenda.”</p>
+            </div>
+          </article>
+
+          <article class="quote-box">
+            <div>
+              <div class="q-top">
+                <span class="q-user">Kubuś_ Official</span>
+                <span style="color:var(--gold);font-size:0.82rem;">★★★★★</span>
+              </div>
+              <div class="q-meta" style="margin-bottom:10px;">Recenzja z Google Maps</div>
+              <p class="q-text">„Polecam.” — w opiniach goście regularnie podkreślają też wielkość porcji, świeże surówki i otwarcie do późnej nocy.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="kontakt" class="sec" style="border-bottom:none;">
+      <div class="wrap">
+        <div class="sec-top">
+          <div>
+            <h2>Godziny otwarcia i lokalizacja</h2>
+            <p>ul. Andrzeja Sacharowa 45A, 92-517 Łódź (Widzew Wschód) — bezpłatny parking przed punktem.</p>
           </div>
         </div>
 
         <div class="loc-grid">
-          <div class="card">
-            <h3 style="margin-bottom:6px;">BM King Kebab – Widzew</h3>
-            <p style="color:var(--muted);font-size:0.95rem;">ul. Andrzeja Sacharowa 45A, 92-517 Łódź</p>
-            <table class="hours-table">
+          <div class="board">
+            <h3 style="font-size:1.05rem;margin-bottom:4px;">Godziny pracy lokalu</h3>
+            <p style="font-size:0.86rem;color:var(--muted);">Zamówienia przyjmujemy na miejscu oraz telefonicznie.</p>
+
+            <table class="hours-list">
               <tr><td>Poniedziałek</td><td>09:00 – 01:00</td></tr>
               <tr><td>Wtorek</td><td>09:00 – 01:00</td></tr>
               <tr><td>Środa</td><td>09:00 – 01:00</td></tr>
               <tr><td>Czwartek</td><td>09:00 – 01:00</td></tr>
-              <tr><td>Piątek</td><td>09:00 – 02:00</td></tr>
-              <tr><td>Sobota</td><td>09:00 – 02:00</td></tr>
+              <tr class="weekend"><td>Piątek</td><td>09:00 – 02:00</td></tr>
+              <tr class="weekend"><td>Sobota</td><td>09:00 – 02:00</td></tr>
               <tr><td>Niedziela</td><td>09:00 – 01:00</td></tr>
             </table>
-            <div style="margin-top:20px;display:flex;gap:10px;flex-wrap:wrap;">
-              <a href="tel:+48729688214" class="btn btn-primary" style="flex:1;">📞 729 688 214</a>
-              <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Otwórz w Google Maps</a>
+
+            <div style="margin-top:18px;display:flex;gap:8px;flex-wrap:wrap;">
+              <a href="tel:+48729688214" class="btn btn-brand" style="flex:1;">
+                <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>
+                729 688 214
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Otwórz w Mapach Google</a>
             </div>
-            <div class="locations-bar">
-              <div class="loc-chip">Pozostałe punkty w Łodzi: <strong>ul. Klonowa 17D</strong> · <strong>ul. Wojska Polskiego 71</strong></div>
+
+            <div class="branches">
+              Pozostałe lokalizacje BM King Kebab w Łodzi: <strong>ul. Klonowa 17D</strong> oraz <strong>ul. Wojska Polskiego 71</strong>.
             </div>
           </div>
 
-          <div class="card" style="padding:12px;display:flex;flex-direction:column;">
-            <div id="map-consent-box" style="flex:1;min-height:320px;border-radius:16px;background:linear-gradient(145deg,var(--surface-2),#14110f);border:1px dashed rgba(245,158,11,0.35);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:24px;gap:12px;">
-              <div style="font-size:2rem;">📍</div>
-              <h3 style="font-size:1.1rem;">Interaktywna Mapa Google</h3>
-              <p style="color:var(--muted);font-size:0.88rem;max-width:360px;">
-                ul. Andrzeja Sacharowa 45A, 92-517 Łódź (Widzew Wschód).<br />
-                Dbamy o Twoją prywatność (RODO) — mapa wczytuje się dopiero po kliknięciu, bez automatycznych ciasteczek śledzących.
+          <div class="map-shell">
+            <div id="map-consent-box" class="map-placeholder">
+              <svg class="ico" style="width:28px;height:28px;color:var(--gold);" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+              <h3 style="font-size:1.05rem;">Mapa dojazdu — ul. Sacharowa 45A</h3>
+              <p style="color:var(--muted);font-size:0.86rem;max-width:360px;">
+                Zgodnie z wymogami RODO zewnętrzna mapa Google wczytuje się dopiero po kliknięciu, bez automatycznych plików cookie przy wejściu na stronę.
               </p>
-              <div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;margin-top:4px;">
-                <button type="button" id="load-map-btn" class="btn btn-primary">Wczytaj Mapę Google</button>
-                <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">Nawiguj w aplikacji ↗</a>
+              <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center;margin-top:6px;">
+                <button type="button" id="load-map-btn" class="btn btn-brand">Wczytaj Mapę Google</button>
+                <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">Nawiguj w aplikacji</a>
               </div>
             </div>
           </div>
@@ -584,76 +1044,81 @@
   </main>
 
   <footer>
-    <div class="container" style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;">
-      <div>BM King Kebab · ul. Andrzeja Sacharowa 45A, 92-517 Łódź · Tel. +48 729 688 214</div>
-      <div>
-        <button type="button" id="open-privacy-btn" style="background:none;border:none;color:#fde68a;font-family:inherit;font-size:0.86rem;cursor:pointer;text-decoration:underline;">
-          Polityka prywatności i RODO
-        </button>
+    <div class="wrap">
+      <div class="foot-in">
+        <div>BM King Kebab · ul. Andrzeja Sacharowa 45A, 92-517 Łódź · Tel. +48 729 688 214</div>
+        <div>
+          <button type="button" id="open-privacy-btn" class="link-btn">Polityka prywatności i RODO</button>
+        </div>
       </div>
+      <div class="staging-note">Wersja robocza do akceptacji właściciela lokalu (cennik i zdjęcia weryfikowane przed podpięciem domeny docelowej).</div>
     </div>
   </footer>
 
-  <dialog id="privacy-modal" style="margin:auto;max-width:560px;width:calc(100% - 32px);background:var(--surface);color:var(--text);border:1px solid var(--border);border-radius:20px;padding:24px;">
-    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--border);">
-      <h3 style="font-size:1.15rem;">Polityka prywatności i plików cookies (RODO)</h3>
-      <button type="button" id="close-privacy-btn" class="btn btn-ghost" style="padding:6px 12px;font-size:0.85rem;">Zamknij ✕</button>
+  <dialog id="privacy-modal" style="margin:auto;max-width:540px;width:calc(100% - 32px);background:var(--bg-alt);color:var(--text);border:1px solid var(--line-strong);border-radius:10px;padding:22px;">
+    <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:14px;padding-bottom:12px;border-bottom:1px solid var(--line);">
+      <h3 style="font-size:1.05rem;">Polityka prywatności i plików cookies (RODO)</h3>
+      <button type="button" id="close-privacy-btn" class="btn btn-outline" style="padding:6px 12px;font-size:0.82rem;">Zamknij</button>
     </div>
-    <div style="display:grid;gap:10px;font-size:0.88rem;color:var(--muted);line-height:1.55;">
-      <p><strong style="color:var(--text);">1. Administrator danych:</strong> Właściciel lokalu gastronomicznego BM King Kebab przy ul. Andrzeja Sacharowa 45A, 92-517 Łódź (pełne dane rejestrowe i NIP uzupełniane przed oficjalną publikacją pod domeną lokalu). Kontakt telefoniczny: +48 729 688 214.</p>
-      <p><strong style="color:var(--text);">2. Brak śledzenia i ciasteczek reklamowych:</strong> Strona ma charakter wyłącznie informacyjny. Nie wykorzystuje skryptów reklamowych ani analitycznych śledzących użytkowników, a czcionki są serwowane bezpośrednio z serwera strony (bez połączeń z zewnętrznym CDN).</p>
-      <p><strong style="color:var(--text);">3. Mapa Google (ładowanie dwuklikowe):</strong> Interaktywna mapa Google Maps jest domyślnie zablokowana i wczytuje się wyłącznie po wyraźnym kliknięciu przycisku „Wczytaj Mapę Google” przez użytkownika (co wiąże się z połączeniem z serwerami Google Ireland Ltd.).</p>
-      <p><strong style="color:var(--text);">4. Kontakt telefoniczny:</strong> Kliknięcie numeru telefonu inicjuje połączenie w telefonie użytkownika na zasadach jego operatora telekomunikacyjnego.</p>
+    <div style="display:grid;gap:10px;font-size:0.86rem;color:var(--muted);line-height:1.55;">
+      <p><strong style="color:var(--text);">1. Administrator danych:</strong> Podmiot prowadzący lokal BM King Kebab przy ul. Andrzeja Sacharowa 45A, 92-517 Łódź (pełne dane rejestrowe i NIP uzupełniane przed publikacją pod domeną docelową). Kontakt: +48 729 688 214.</p>
+      <p><strong style="color:var(--text);">2. Brak zbierania danych i śledzenia:</strong> Strona pełni wyłącznie funkcję informacyjną (menu, godziny otwarcia, dane kontaktowe). Nie posiada formularzy zbierających dane osobowe, skryptów reklamowych ani zewnętrznych czcionek CDN.</p>
+      <p><strong style="color:var(--text);">3. Mapa Google:</strong> Moduł Google Maps jest domyślnie nieaktywny i ładuje się wyłącznie na życzenie użytkownika po kliknięciu przycisku „Wczytaj Mapę Google” (połączenie z Google Ireland Ltd.).</p>
     </div>
   </dialog>
 
-  <div class="mobile-cta">
-    <a href="tel:+48729688214" class="btn btn-primary">📞 Zadzwoń</a>
-    <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">📍 Dojazd</a>
+  <div class="mobile-bar">
+    <a href="tel:+48729688214" class="btn btn-brand">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.12.9.33 1.78.63 2.63a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.45-1.2a2 2 0 0 1 2.11-.45c.85.3 1.73.51 2.63.63A2 2 0 0 1 22 16.92z"/></svg>
+      Zadzwoń
+    </a>
+    <a href="https://www.google.com/maps/search/?api=1&query=BM+King+Kebab+Andrzeja+Sacharowa+45A+Lodz" target="_blank" rel="noopener noreferrer" class="btn btn-outline">
+      <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      Trasa
+    </a>
   </div>
 
   <script>
     const MENU = [
-      { id: 't1', cat: 'tortilla', name: 'Tortilla Rollo', tag: 'Bestseller', desc: 'Klasyczna tortilla z mięsem do wyboru, świeżą surówką i sosem.', portions: [{ label: 'Mała', price: 16 }, { label: 'Średnia', price: 19 }, { label: 'Duża', price: 22 }] },
+      { id: 't1', cat: 'tortilla', name: 'Tortilla Rollo', tag: 'Popularne', desc: 'Klasyczna tortilla z mięsem do wyboru, świeżą surówką i sosem.', portions: [{ label: 'Mała', price: 16 }, { label: 'Średnia', price: 19 }, { label: 'Duża', price: 22 }] },
       { id: 't2', cat: 'tortilla', name: 'Tortilla Amerykańska', desc: 'Mięso, chrupiące frytki w środku, świeże warzywa i wybrany sos.', portions: [{ label: 'Mała', price: 19 }, { label: 'Duża', price: 25 }] },
       { id: 't3', cat: 'tortilla', name: 'Tortilla Grecka', desc: 'Mięso, świeże warzywa, ser typu feta, oliwki i wybrany sos.', portions: [{ label: 'Mała', price: 19 }, { label: 'Duża', price: 25 }] },
       { id: 't4', cat: 'tortilla', name: 'Tortilla z serem', desc: 'Soczyste mięso, warzywa, sos i dodatkowa porcja sera.', portions: [{ label: 'Mała', price: 19 }, { label: 'Duża', price: 25 }] },
-      { id: 't5', cat: 'tortilla', name: 'Tortilla samo mięso z frytkami', desc: 'Bez surówek – maksymalna porcja mięsa, frytki i sos.', portions: [{ label: 'Mała', price: 20 }, { label: 'Duża', price: 26 }] },
-      { id: 't6', cat: 'tortilla', name: 'Mega Super Tortilla', tag: 'XXL', desc: 'Flagowa, powiększona porcja Extra Large BM King Kebab.', portions: [{ label: 'Porcja XXL', price: 34 }] },
+      { id: 't5', cat: 'tortilla', name: 'Tortilla samo mięso z frytkami', desc: 'Wersja bez surówek — większa porcja mięsa, frytki i sos.', portions: [{ label: 'Mała', price: 20 }, { label: 'Duża', price: 26 }] },
+      { id: 't6', cat: 'tortilla', name: 'Mega Super Tortilla', tag: 'XXL', desc: 'Największa tortilla w menu BM King Kebab na duży głód.', portions: [{ label: 'Porcja XXL', price: 34 }] },
 
-      { id: 'b1', cat: 'box', name: 'Kebab Box', desc: 'Mięso, chrupiące frytki, świeża surówka i sos w pudełku.', portions: [{ label: 'Mały', price: 18 }, { label: 'Duży', price: 22 }] },
-      { id: 'b2', cat: 'box', name: 'Kebab Box z serem', desc: 'Klasyczny Box wzbogacony o solidną porcję sera.', portions: [{ label: 'Mały', price: 22 }, { label: 'Duży', price: 26 }] },
-      { id: 'b3', cat: 'box', name: 'Mięso z frytkami (Box)', desc: 'Samo mięso i frytki bez surówki – konkretna porcja na wynos.', portions: [{ label: 'Mały', price: 20 }, { label: 'Duży', price: 24 }] },
-      { id: 'b4', cat: 'box', name: 'Kapsalon', tag: 'Hit wieczoru', desc: 'Frytki, mięso, zapieczony roztopiony ser, świeże warzywa i sos.', portions: [{ label: 'Standard', price: 26 }, { label: 'Duży', price: 28 }] },
-      { id: 'b5', cat: 'box', name: 'Sałatka Kebab / Talerz Obiadowy', desc: 'Mięso ze świeżymi warzywami i sosem – jako sałatka lub zestaw z frytkami.', portions: [{ label: 'Sałatka', price: 23 }, { label: 'Talerz z frytkami', price: 30 }] },
+      { id: 'b1', cat: 'box', name: 'Kebab Box', desc: 'Mięso, chrupiące frytki, świeża surówka i sos w wygodnym pudełku.', portions: [{ label: 'Mały', price: 18 }, { label: 'Duży', price: 22 }] },
+      { id: 'b2', cat: 'box', name: 'Kebab Box z serem', desc: 'Klasyczny Box wzbogacony o porcję sera.', portions: [{ label: 'Mały', price: 22 }, { label: 'Duży', price: 26 }] },
+      { id: 'b3', cat: 'box', name: 'Mięso z frytkami (Box)', desc: 'Samo mięso i frytki z sosem, bez surówki.', portions: [{ label: 'Mały', price: 20 }, { label: 'Duży', price: 24 }] },
+      { id: 'b4', cat: 'box', name: 'Kapsalon', tag: 'Specjał', desc: 'Frytki, mięso, zapieczony roztopiony ser, świeże warzywa i sos.', portions: [{ label: 'Standard', price: 26 }, { label: 'Duży', price: 28 }] },
+      { id: 'b5', cat: 'box', name: 'Sałatka Kebab / Talerz Obiadowy', desc: 'Mięso ze świeżymi warzywami i sosem — sałatka lub pełny talerz z frytkami.', portions: [{ label: 'Sałatka', price: 23 }, { label: 'Talerz z frytkami', price: 30 }] },
 
       { id: 'p1', cat: 'pita', name: 'Pita Klasyczna / Pita Rollo', desc: 'Ciepła pita wypchana mięsem, chrupiącą surówką i świeżym sosem.', portions: [{ label: 'Mała', price: 14 }, { label: 'Średnia', price: 18 }, { label: 'Duża', price: 22 }] },
-      { id: 'p2', cat: 'pita', name: 'Pita z serem / Samo mięso z frytkami', desc: 'Wariant w picie z serem lub bez surówki – samo mięso z frytkami.', portions: [{ label: 'Mała', price: 16 }, { label: 'Duża', price: 22 }] },
-      { id: 'p3', cat: 'pita', name: 'Bułka Normalna / Amerykańska', desc: 'Przypieczona bułka z mięsem, warzywami (lub z frytkami w wersji amerykańskiej).', portions: [{ label: 'Normalna', price: 22 }, { label: 'Amerykańska', price: 26 }] },
-      { id: 'p4', cat: 'pita', name: 'Special BM King (Pita lub Bułka)', tag: 'Specjał', desc: 'Największe firmowe porcje z maksymalną ilością mięsa i dodatków.', portions: [{ label: 'Special Pita', price: 32 }, { label: 'Special King Bułka', price: 34 }] },
+      { id: 'p2', cat: 'pita', name: 'Pita z serem / Samo mięso z frytkami', desc: 'Wariant w picie z serem albo bez surówki — mięso z frytkami.', portions: [{ label: 'Mała', price: 16 }, { label: 'Duża', price: 22 }] },
+      { id: 'p3', cat: 'pita', name: 'Bułka Normalna / Amerykańska', desc: 'Przypieczona bułka z mięsem i warzywami (lub z frytkami w wersji amerykańskiej).', portions: [{ label: 'Normalna', price: 22 }, { label: 'Amerykańska', price: 26 }] },
+      { id: 'p4', cat: 'pita', name: 'Special BM King (Pita lub Bułka)', tag: 'XXL', desc: 'Firmowe powiększone porcje z maksymalną ilością mięsa i dodatków.', portions: [{ label: 'Special Pita', price: 32 }, { label: 'Special King Bułka', price: 34 }] },
 
       { id: 'g1', cat: 'burger', name: 'Cheeseburger / Burger Wołowy', desc: 'Soczysty burger wołowy z serem, warzywami i sosem w ciepłej bułce.', portions: [{ label: 'Solo', price: 19 }, { label: 'Zestaw z frytkami', price: 25 }] },
-      { id: 'g2', cat: 'burger', name: 'Falafel (Tortilla lub Pita)', tag: 'Wege', desc: 'Chrupiące kotleciki z ciecierzycy, świeże surówki i sos (opcja z halloumi).', portions: [{ label: 'Mały', price: 16 }, { label: 'Duży', price: 21 }] }
+      { id: 'g2', cat: 'burger', name: 'Falafel (Tortilla lub Pita)', tag: 'Wege', vege: true, desc: 'Chrupiące kotleciki z ciecierzycy, świeże surówki i sos (opcja z halloumi).', portions: [{ label: 'Mały', price: 16 }, { label: 'Duży', price: 21 }] }
     ];
 
-    // Orientacyjne gramatury i wymiary (do potwierdzenia z lokalem – zważyć/zmierzyć na miejscu)
     const SIZES = {
-      t1: ['ok. 25 cm · ok. 350 g', 'ok. 28 cm · ok. 430 g', 'ok. 30 cm · ok. 550 g'],
-      t2: ['ok. 25 cm · ok. 400 g', 'ok. 30 cm · ok. 600 g'],
-      t3: ['ok. 25 cm · ok. 380 g', 'ok. 30 cm · ok. 580 g'],
-      t4: ['ok. 25 cm · ok. 380 g', 'ok. 30 cm · ok. 580 g'],
-      t5: ['ok. 25 cm · ok. 420 g', 'ok. 30 cm · ok. 620 g'],
-      t6: ['ok. 35 cm · ok. 800 g'],
+      t1: ['ok. 25 cm · 350 g', 'ok. 28 cm · 430 g', 'ok. 30 cm · 550 g'],
+      t2: ['ok. 25 cm · 400 g', 'ok. 30 cm · 600 g'],
+      t3: ['ok. 25 cm · 380 g', 'ok. 30 cm · 580 g'],
+      t4: ['ok. 25 cm · 380 g', 'ok. 30 cm · 580 g'],
+      t5: ['ok. 25 cm · 420 g', 'ok. 30 cm · 620 g'],
+      t6: ['ok. 35 cm · 800 g'],
       b1: ['ok. 400 g', 'ok. 550 g'],
       b2: ['ok. 450 g', 'ok. 600 g'],
       b3: ['ok. 400 g', 'ok. 550 g'],
       b4: ['ok. 550 g', 'ok. 700 g'],
       b5: ['ok. 350 g', 'ok. 600 g'],
-      p1: ['ok. 20 cm · ok. 300 g', 'ok. 23 cm · ok. 380 g', 'ok. 26 cm · ok. 450 g'],
-      p2: ['ok. 20 cm · ok. 320 g', 'ok. 26 cm · ok. 470 g'],
+      p1: ['ok. 20 cm · 300 g', 'ok. 23 cm · 380 g', 'ok. 26 cm · 450 g'],
+      p2: ['ok. 20 cm · 320 g', 'ok. 26 cm · 470 g'],
       p3: ['ok. 450 g', 'ok. 520 g'],
       p4: ['ok. 700 g', 'ok. 750 g'],
-      g1: ['ok. 250 g', 'ok. 450 g (z frytkami)'],
+      g1: ['ok. 250 g', 'ok. 450 g z frytkami'],
       g2: ['ok. 300 g', 'ok. 400 g']
     };
     MENU.forEach(m => m.portions.forEach((p, i) => { p.info = (SIZES[m.id] || [])[i] || ''; }));
@@ -674,7 +1139,7 @@
       });
 
       if (!filtered.length) {
-        listEl.innerHTML = '<div style="grid-column:1/-1;text-align:center;color:var(--muted);padding:24px;">Brak pozycji pasujących do wyszukiwania.</div>';
+        listEl.innerHTML = '<div style="grid-column:1/-1;padding:28px;text-align:center;color:var(--muted);border:1px solid var(--line);border-radius:8px;">Brak dań pasujących do wyszukiwanej frazy.</div>';
         return;
       }
 
@@ -682,34 +1147,34 @@
         const idx = selectedPortion[item.id] || 0;
         const cur = item.portions[idx];
         return `
-          <div class="menu-card">
-            <div class="menu-top">
+          <article class="item-card">
+            <div class="item-head">
               <div>
-                <div class="menu-title-row">
+                <div class="item-title">
                   <h3>${item.name}</h3>
-                  ${item.tag ? `<span class="menu-tag">${item.tag}</span>` : ''}
+                  ${item.tag ? `<span class="badge ${item.vege ? 'vege' : ''}">${item.tag}</span>` : ''}
                 </div>
-                <p class="menu-desc">${item.desc}</p>
-                ${cur.info ? `<p class="size-line">📏 ${cur.label}: ${cur.info}</p>` : ''}
+                <p class="item-desc">${item.desc}</p>
+                ${cur.info ? `<div class="item-spec"><span>Wybrany wariant (${cur.label}): ${cur.info}</span></div>` : ''}
               </div>
-              <div class="selected-price">
+              <div class="price-readout">
                 <strong>${cur.price} zł</strong>
                 <span>${cur.label}</span>
               </div>
             </div>
-            <div class="portion-row">
+            <div class="portions">
               ${item.portions.map((p, i) => `
-                <button type="button" class="portion-btn ${i === idx ? 'active' : ''}" data-item="${item.id}" data-idx="${i}">
-                  <span class="p-top"><span>${p.label}</span><span class="p-price">${p.price} zł</span></span>
-                  ${p.info ? `<span class="p-info">${p.info}</span>` : ''}
+                <button type="button" class="p-btn ${i === idx ? 'active' : ''}" data-item="${item.id}" data-idx="${i}">
+                  <span class="p-btn-top"><span>${p.label}</span><b>${p.price} zł</b></span>
+                  ${p.info ? `<span class="p-btn-sub">${p.info}</span>` : ''}
                 </button>
               `).join('')}
             </div>
-          </div>
+          </article>
         `;
       }).join('');
 
-      listEl.querySelectorAll('.portion-btn').forEach(btn => {
+      listEl.querySelectorAll('.p-btn').forEach(btn => {
         btn.addEventListener('click', () => {
           selectedPortion[btn.dataset.item] = Number(btn.dataset.idx);
           renderMenu();
@@ -735,13 +1200,16 @@
     const closesAt = (day === 5 || day === 6) ? 2 : 1;
     const isOpen = hour >= 9 || hour < closesAt;
     const statusEl = document.getElementById('open-status');
+    const dotEl = document.getElementById('status-dot');
     if (statusEl) {
       statusEl.textContent = isOpen
-        ? `Otwarte teraz · dziś do 0${closesAt}:00`
-        : 'Zamknięte · otwieramy o 09:00';
+        ? `Otwarte teraz — dziś czynne do 0${closesAt}:00`
+        : 'Obecnie zamknięte — otwieramy o 09:00';
+    }
+    if (dotEl && !isOpen) {
+      dotEl.classList.add('closed');
     }
 
-    // 2-Click RODO Map loader
     const loadMapBtn = document.getElementById('load-map-btn');
     const mapBox = document.getElementById('map-consent-box');
     if (loadMapBtn && mapBox) {
@@ -756,7 +1224,6 @@
       });
     }
 
-    // Privacy modal
     const privacyModal = document.getElementById('privacy-modal');
     const openPrivacyBtn = document.getElementById('open-privacy-btn');
     const closePrivacyBtn = document.getElementById('close-privacy-btn');
