@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://hevgaaaa-jpg.github.io/bm-king-kebab/sitemap.xml
