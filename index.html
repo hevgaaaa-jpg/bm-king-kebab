@@ -1097,10 +1097,10 @@
 
         <div class="chips" role="group" aria-label="Szybkie filtry">
           <span class="chips-label">Szybkie filtry:</span>
-          <button type="button" class="chip" aria-pressed="false" data-flag="hit">🔥 Hity</button>
-          <button type="button" class="chip" aria-pressed="false" data-flag="budget">💸 Do 20 zł</button>
-          <button type="button" class="chip" aria-pressed="false" data-flag="cheese">🧀 Z serem</button>
-          <button type="button" class="chip" aria-pressed="false" data-flag="vege">🌱 Wege</button>
+          <button type="button" class="chip" aria-pressed="false" data-flag="hit">Hity</button>
+          <button type="button" class="chip" aria-pressed="false" data-flag="budget">Do 20 zł</button>
+          <button type="button" class="chip" aria-pressed="false" data-flag="cheese">Z serem</button>
+          <button type="button" class="chip" aria-pressed="false" data-flag="vege">Wege</button>
         </div>
 
         <div class="menu-grid" id="menu-list" aria-live="polite"></div>
@@ -1659,7 +1659,7 @@
       if (!entries.length) return;
       const total = entries.reduce((sum, e) => sum + e.qty * e.price, 0);
       const text = 'Zamówienie BM King Kebab:\n' + entries.map(e => `${e.qty}× ${e.name} (${e.label}) — ${e.qty * e.price} zł`).join('\n') + `\nSuma orientacyjna: ${total} zł\nTel. 729 688 214`;
-      try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Skopiowano ✓'; }
+      try { await navigator.clipboard.writeText(text); copyBtn.textContent = 'Skopiowano'; }
       catch (err) { copyBtn.textContent = 'Nie udało się skopiować'; }
       setTimeout(() => { copyBtn.textContent = 'Kopiuj listę'; }, 1800);
     });
